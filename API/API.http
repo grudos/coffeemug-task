@@ -1,0 +1,18 @@
+@API_HostAddress = http://localhost:5197
+
+GET {{API_HostAddress}}/products
+Accept: application/json
+
+###
+
+POST {{API_HostAddress}}/products
+Content-Type: application/json
+
+{
+  "name": "Coffee Mug",
+  "description": "Ceramic mug",
+  "price": 12.99,
+  "stock": 100
+}
+
+###
